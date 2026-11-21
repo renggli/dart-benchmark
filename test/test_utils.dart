@@ -4,6 +4,6 @@ import 'package:checks/checks.dart';
 extension BenchmarkSamplesChecks on Subject<List<double>> {
   /// Asserts that all samples are positive numbers.
   void allPositive() {
-    every((s) => s.isGreaterThan(0.0));
+    every(.it()..isGreaterThan(0.0));
   }
 }
