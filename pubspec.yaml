@@ -12,7 +12,7 @@ dependencies:
   data: ^0.15.2
   meta: ^1.19.0
   more: ^4.8.1
-  petitparser: ^7.1.0
+  petitparser: ^7.3.0
 dev_dependencies:
   checks: ^0.4.0
   lints: ^6.1.0
